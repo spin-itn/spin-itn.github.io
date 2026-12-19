@@ -26,6 +26,11 @@ I am Mahsa Safarkhani, PhD student of SPIN-ITN at the University of Hamburg. I c
 [Google Scholar](https://scholar.google.com/citations?user=azjDZBIAAAAJ&hl=en)
 
 ---
+__PhD defense__
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/P0f9m4l9bKI?si=aauab1hnszA4GKVk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
 __Publication__
 
 S. Schippkus, M. Safarkhani, C. Hadziioannou, Continuous isolated noise sources induce repeating   waves in the coda of ambient noise correlations, Seismica, 2023, https://seismica.library.mcgill.ca/article/view/499/1174
