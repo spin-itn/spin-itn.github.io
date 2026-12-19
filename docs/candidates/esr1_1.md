@@ -26,6 +26,10 @@ __Introduction__
 I am from Anhui, China, a geophysics PhD student at LMU. I am very interested in the emerging seismological observation technology, especially the theory of rotational seismology. The current research mainly uses the surface wave theory to study the earth's internal structure and anisotropy.
 
 ---
+__PhD defense__
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0XjgnUhL7d8?si=39YOjYwvH3xSiOBe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+---
 __Publication__
 
 Tang, L., Igel, H., & Montagner, J. P. (2023). Anisotropy and deformation processes in Southern California from rotational observations. Geophysical Research Letters, 50(23), e2023GL105970.
