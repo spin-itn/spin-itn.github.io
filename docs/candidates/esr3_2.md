@@ -28,6 +28,11 @@ Afterwards, I went to ETH Zurich for a MSc in Geophysics. I took the time in Zur
 I joined LMU Munich in 2021 as a PhD student in Computational Seismology under the supervision of Prof. Heiner Igel and Prof. Alice-Agnes Gabriel. My current research concerns the propagation of seismic waves in nonlinear materials (a type of nonlinear hyperbolic PDEs). The principal method that I may use is the Discontinuous Galerkin Method. The major goal of my research is to develop a parallelized code for large scale wave propagation in nonlinear rheology. May you get to know more about my research [here](https://aangniu.github.io/).
 
 ---
+__PhD defense__
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/wfCMUJmjH1A?si=b4kOtTdUOCfthbYv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
 __Publication__
 
 Z. Niu, A. A.  Gabriel, L. Seelinger, H.  Igel, Modeling and Quantifying Parameter Uncertainty of Co-seismic Non-classical Nonlinearity in Rocks, JGR: Solid Earth, 2024, https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/2023JB027149
