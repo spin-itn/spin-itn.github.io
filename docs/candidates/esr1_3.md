@@ -30,6 +30,11 @@ My name is Mirko and I come from Napoli, Italy. I graduated in Physics at the Un
 In October 2021, I began my PhD under the supervision of Michel Campillo and Helle Pedersen. My thesis, titled "Wavefield Gradients Method to Monitor the Earth's Crust," explores the potential use of new observables, such as rotations and linear strain, for seismic monitoring.
 
 ---
+__PhD defense__
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/eak4WFA2wCE?si=fTOpBxoOkDyCIAJZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
 __Publication__
 
 Design, Implementation and Testing of a Network-Based Earthquake Early Warning System in Greece, M. Bracale, S. Colombelli, L. Elia, V. Karakostas,A. Zollo 2021 [ DOI 10.3389/feart.2021.667160 ]
