@@ -30,6 +30,11 @@ My research is focused on the detection and characterization of signals for mult
 In my free time I like to do outdoor sports. The mountains around Grenoble are ideal for skiing in winter and hiking in summer. I also play for the local chess club, a perfect hobby for bad weather days.
 
 ---
+__PhD defense
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pUTAXAKefBA?si=hWlUAQVEWITjQThX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
 __Publication__
 
 Grimm, J., Poli, P., & Jousset, P. (2023). Detecting seismo-volcanic events based on inter-channel coherency of a DAS cable (No. EGU23-9089). Copernicus Meetings.
