@@ -24,6 +24,11 @@ My story begins at the University of The Andes (Colombia), where I studied my ba
 Currently I’m now part of the SPIN network, working as a PhD candidate at the GFZ-Potsdam (Germany). Here my task is to understand the complex seismo-acoustic wavefield interactions at the vicinity of Mt. Etna volcano (Sicily), specifically focusing on non-linear elastic ground response triggered by volcanic explosions. For this purpose I use data from a deployed multi-instrumental network: broad-band seismic stations, infrasound sensors, and fiber optic Distributed Dynamic Strain Sensing (a.k.a DAS).
 
 ---
+__PhD defense__
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/R4Wxc7ohARs?si=NdQDoV3bvP6hCupp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
 __Publication__
 
 Diaz-Meza, S., Jousset, P., Currenti, G., Wollin, C., Krawczyk, C., Clarke, A., & Chalari, A. (2023). On the Comparison of Records from Standard and Engineered Fiber Optic Cables at Etna Volcano (Italy). Sensors, 23(7), 3735. https://doi.org/10.3390/s23073735
