@@ -28,6 +28,10 @@ I obtained my bachelor's degree at the National Polytechnic institute of Mexico 
 After working in the Earthquake engineering area at the UNAM Institute of Engineering, and getting experience in numerical modeling of seismic wave propagation in complex media, I focused my research interest on the development of wavefield-based techniques at different scales (material and structural scales) to unveil damage in civil structures. 
 During my free time, I enjoy learning new skills and practicing activities such as hiking, calisthenics, and dancing Latin rhythms.
 
+---
+__PhD defense__
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6eXHe9HMeBY?si=Z_L4A_eslPpZkieA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ---
 __Publication__
