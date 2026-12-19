@@ -24,6 +24,11 @@ __Introduction__
 My name is Sebastian and I am a PhD-student at the Swiss Federal Institute for Technology in Zurich in the Seismology and Wave Physics Group. My research interests encompass seismic simulations, theoretical aspects of inverse theory as well as newly emerging sensing technologies such as distributed acoustic sensing. Geophysics in general has always been particularly appealing to me because we somehow manage to describe the great outdoors with codes and numbers – except when we cannot. In my free, you can probably find me either hiking or skiing in the mountains.
 
 ---
+__PhD defense__
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8BfsEjKJfQ4?si=T-HzE0KCxwDH-E4h" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
 __Publication__
 
 A. Fichtner, F. Walter, P. Paitz, S. Klaasen, D.C. Bowden, S. Noe, N. Müller, D. Husmann, J. Morel, An illustrated guide to: Distributed and integrated fiber-optic sensing in seismology, Earthquake Science, 2025, http://www.equsci.org.cn/article/doi/10.1016/j.eqs.2024.09.006
